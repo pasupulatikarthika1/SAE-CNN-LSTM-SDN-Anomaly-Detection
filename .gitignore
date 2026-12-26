@@ -65,3 +65,7 @@ test_data/
 # Temporary result files
 results/*temp*
 results/*backup*
+baseline_freeze/results_snapshot/
+ext1_logs/*.jsonl
+*.zip
+*.png
