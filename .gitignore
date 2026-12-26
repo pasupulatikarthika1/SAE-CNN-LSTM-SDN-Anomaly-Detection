@@ -1,0 +1,67 @@
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# IDE files
+.idea/
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files and logs
+*.log
+*.tmp
+*.swp
+
+# Raw datasets and large temporary data
+dataset/
+datasets/
+processed/
+*.csv
+*.pcap
+*.pcapng
+
+# Python and experiment temporary outputs
+.ipynb_checkpoints/
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Large project archives
+*.zip
+*.tar
+*.gz
+
+# Backup copies
+*.backup*
+*_backup.py
+*before_integration_fix*
+*before_flag_fix*
+
+# Windows alternate data stream metadata
+*:Zone.Identifier
+
+# Project archives
+*.zip
+*.tar
+*.gz
+
+# Generated NumPy arrays and test datasets
+*.npy
+test_data/
+
+# Temporary result files
+results/*temp*
+results/*backup*

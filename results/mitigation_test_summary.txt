@@ -1,0 +1,31 @@
+SDN AI MITIGATION TEST
+Date: 28 November 2026
+
+1. Baseline HTTP:
+   h1 -> h2 TCP port 8080
+   Result: Successful
+
+2. Attack decision:
+   Prediction: ATTACK (manually supplied test decision)
+   Source: 10.0.0.1
+   Destination: 10.0.0.2
+   Protocol: TCP
+   Destination port: 8080
+
+3. OpenFlow mitigation:
+   Priority: 100
+   Action: DROP
+   Matching packets dropped: 3
+   Bytes dropped: 222
+
+4. HTTP after mitigation:
+   Result: Connection timed out after 3 seconds
+
+5. Legitimate traffic:
+   pingall: 0% packet loss
+   Result: Successful
+
+Conclusion:
+   Selective OpenFlow mitigation was successfully demonstrated.
+   The manual ATTACK decision test does not establish end-to-end
+   automated AI detection and mitigation.

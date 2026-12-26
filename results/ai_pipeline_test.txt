@@ -1,0 +1,14 @@
+[0;93m2026-11-27 15:50:20.486950224 [W:onnxruntime:Default, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
+/home/karthika/sdn-project/.venv/lib/python3.10/site-packages/sklearn/base.py:442: InconsistentVersionWarning: Trying to unpickle estimator StandardScaler from version 1.6.1 when using version 1.7.2. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/karthika/sdn-project/.venv/lib/python3.10/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+FEATURES: 65
+SCALED: (1, 65)
+SAE OUTPUT: (1, 32)
+CNN-LSTM INPUT: (1, 32, 1)
+PREDICTION: (1, 1)
+PROBABILITY: 0.08675399422645569
+PIPELINE EXECUTION: PASSED
+TEST TYPE: SMOKE TEST, NOT LIVE TRAFFIC DETECTION

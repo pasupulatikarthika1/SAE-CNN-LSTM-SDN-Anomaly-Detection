@@ -1,0 +1,108 @@
+PROJECT: SAE-CNN-LSTM BASED ANOMALY DETECTION AND MITIGATION
+FOR CLOUD-CENTRIC SDN ENVIRONMENTS
+
+1. IMPLEMENTATION ENVIRONMENT
+- Ubuntu on WSL2
+- Python virtual environment
+- Mininet
+- Open vSwitch
+- OS-Ken SDN controller
+- OpenFlow 1.3
+- Scapy and CICFlowMeter
+- ONNX Runtime
+
+2. MODEL PIPELINE
+Network traffic / PCAP
+       |
+       v
+CICFlowMeter feature extraction
+       |
+       v
+65-feature mapping
+       |
+       v
+Saved StandardScaler
+       |
+       v
+Sparse Autoencoder encoder
+       |
+       v
+32 encoded features
+       |
+       v
+CNN-LSTM classifier
+       |
+       v
+BENIGN / ATTACK prediction
+       |
+       v
+JSON mitigation decision
+       |
+       v
+OS-Ken controller
+       |
+       v
+OpenFlow DROP rule when ATTACK
+
+3. HELD-OUT EVALUATION
+Dataset samples evaluated: 86,275
+Input features: 65
+Encoded features: 32
+
+Accuracy: 99.2188%
+Attack precision: 99.8641%
+Attack recall: 99.1246%
+Attack F1-score: 99.4929%
+False positive rate: 0.4601%
+False negative rate: 0.8754%
+
+Confusion matrix [Attack, Benign]:
+[[66125, 584],
+ [90, 19476]]
+
+Inference time: 2.735 seconds
+Throughput: 31,543.16 samples/second
+
+4. LIVE BENIGN TRAFFIC
+Source: 10.0.0.1:44388
+Destination: 10.0.0.2:8080
+Protocol: TCP
+Benign probability: 0.991571
+Prediction: BENIGN
+
+5. SYN-BURST EXPERIMENT
+Source: 10.0.0.1:40000
+Destination: 10.0.0.2:8080
+Protocol: TCP
+Benign probability: 0.995924
+Prediction: BENIGN
+
+The model classified this generated traffic as BENIGN.
+This is a limitation of the demonstrated live detection result.
+
+6. CONTROLLER TESTS
+- Controller startup: successful
+- Switch registration: successful
+- Nested JSON decision handling: successful
+- Manual ATTACK decision: priority-100 DROP installed
+- HTTP traffic during DROP: connection timed out
+- BENIGN decision restored: DROP removed
+- HTTP traffic after removal: successful
+
+The manual ATTACK test verifies controller mitigation,
+not AI attack detection.
+
+7. RESEARCH REPLICATION LIMITATIONS
+- Paper describes 80 input features reduced to 40.
+- Supplied model artifacts use 65 input features and 32 encoded features.
+- Original training and preprocessing scripts were unavailable.
+- Exact training reproduction and exact feature-selection reproduction
+  have not been independently verified.
+- The available artifacts were used for inference and evaluation.
+
+8. OVERALL CONCLUSION
+The artifact-based AI inference pipeline and SDN controller
+mitigation mechanism were implemented and experimentally tested.
+The controller successfully blocked and restored selected TCP traffic.
+Differences between the paper methodology and supplied artifacts
+must be disclosed in the final presentation.

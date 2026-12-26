@@ -1,0 +1,308 @@
+========== FLOW INFERENCE RESULTS ==========
+Flows processed: 100
+Input features: (100, 65)
+Scaled features: (100, 65)
+SAE encoded shape: (100, 32)
+CNN-LSTM input shape: (100, 32, 1)
+--------------------------------------------
+Flow 1:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 2:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 3:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 4:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 5:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 6:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 7:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 8:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 9:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 10:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 11:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 12:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 13:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 14:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 15:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 16:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 17:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 18:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 19:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 20:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 21:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 22:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 23:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 24:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 25:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 26:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 27:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 28:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 29:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 30:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 31:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 32:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 33:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 34:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 35:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 36:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 37:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 38:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 39:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 40:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 41:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 42:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 43:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 44:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 45:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 46:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 47:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 48:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 49:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 50:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 51:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 52:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 53:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 54:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 55:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 56:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 57:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 58:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 59:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 60:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 61:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 62:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 63:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 64:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 65:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 66:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 67:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 68:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 69:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 70:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 71:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 72:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 73:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 74:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 75:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 76:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 77:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 78:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 79:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 80:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 81:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 82:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 83:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 84:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 85:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 86:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 87:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 88:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 89:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 90:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 91:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 92:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 93:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 94:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 95:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 96:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 97:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 98:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 99:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+Flow 100:
+  Benign probability: 0.989031
+  Prediction: BENIGN
+============================================

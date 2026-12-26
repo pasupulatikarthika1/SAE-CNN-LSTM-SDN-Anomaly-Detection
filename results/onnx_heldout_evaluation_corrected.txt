@@ -1,0 +1,35 @@
+[0;93m2026-11-27 16:22:12.853072938 [W:onnxruntime:Default, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
+
+========== HELD-OUT ONNX EVALUATION ==========
+Samples: 86275
+Features: 65
+SAE output: (86275, 32)
+CNN-LSTM input: (86275, 32, 1)
+Accuracy: 0.992188
+Precision: 0.998641
+Recall: 0.991246
+F1-score: 0.994929
+False Positive Rate: 0.004601
+False Negative Rate: 0.008754
+
+Confusion matrix [Attack, Benign]:
+[[66125   584]
+ [   90 19476]]
+
+Classification report:
+              precision    recall  f1-score   support
+
+      Benign       0.97      1.00      0.98     19566
+      Attack       1.00      0.99      0.99     66709
+
+    accuracy                           0.99     86275
+   macro avg       0.98      0.99      0.99     86275
+weighted avg       0.99      0.99      0.99     86275
+
+Inference time (seconds): 2.735
+Inference throughput (samples/sec): 31543.16
+Threshold: 0.5
+TEST TYPE: OFFLINE HELD-OUT DATA, NOT LIVE TRAFFIC
+==============================================
+
+Results saved in results/

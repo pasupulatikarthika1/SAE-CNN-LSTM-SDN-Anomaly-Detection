@@ -1,0 +1,48 @@
+SDN HTTP MITIGATION AND RECOVERY EXPERIMENT
+Date: 29 November 2026
+
+TOPOLOGY
+h1: 10.0.0.1
+h2: 10.0.0.2
+Switch: s1
+Controller: OS-Ken
+Protocol: OpenFlow 1.3
+HTTP destination port: 8080
+
+TEST 1 - BASELINE
+HTTP request from h1 to h2 succeeded.
+Directory listing was returned.
+
+TEST 2 - MANUAL ATTACK DECISION
+A manually supplied ATTACK decision was written to
+results/mitigation_decision.json.
+This was a controller functionality test, NOT an AI prediction.
+
+TEST 3 - OPENFLOW MITIGATION
+Controller installed a priority-100 TCP DROP rule:
+Source: 10.0.0.1
+Destination: 10.0.0.2
+Destination port: 8080
+Action: DROP
+
+Observed matching packet counter: 33 packets.
+
+TEST 4 - BLOCKING VERIFICATION
+HTTP requests from h1 to h2 timed out.
+wget reported: Connection timed out.
+
+TEST 5 - BENIGN RESTORATION
+Original AI-generated BENIGN decision was restored from
+results/mitigation_decision_ai_benign_backup.json.
+Controller automatically removed the priority-100 DROP rule.
+
+TEST 6 - RECOVERY VERIFICATION
+HTTP request from h1 to h2 succeeded again.
+Directory listing was returned.
+
+CONCLUSION
+The controller's manual ATTACK-to-BENIGN mitigation and recovery
+cycle was demonstrated successfully using real Mininet traffic.
+
+The manual ATTACK decision does not establish AI attack detection.
+The actual model prediction for the captured SYN-burst flow was BENIGN.

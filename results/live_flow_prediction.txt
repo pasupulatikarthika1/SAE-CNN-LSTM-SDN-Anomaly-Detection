@@ -1,0 +1,11 @@
+========== FLOW INFERENCE RESULTS ==========
+Flows processed: 1
+Input features: (1, 65)
+Scaled features: (1, 65)
+SAE encoded shape: (1, 32)
+CNN-LSTM input shape: (1, 32, 1)
+--------------------------------------------
+Flow 1:
+  Benign probability: 0.982756
+  Prediction: BENIGN
+============================================

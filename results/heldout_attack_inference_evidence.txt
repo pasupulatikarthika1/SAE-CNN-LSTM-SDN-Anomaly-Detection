@@ -1,0 +1,27 @@
+HELD-OUT ONNX ATTACK DETECTION EVIDENCE
+Date: 28 November 2026
+Total samples: 86275
+Actual attacks: 66709
+Predicted attacks: 66215
+
+Confusion matrix (rows=actual, columns=predicted)
+[[66125   584]
+ [   90 19476]]
+
+Classification report:
+              precision    recall  f1-score   support
+
+      Attack   0.998641  0.991246  0.994929     66709
+      Benign   0.970887  0.995400  0.982991     19566
+
+    accuracy                       0.992188     86275
+   macro avg   0.984764  0.993323  0.988960     86275
+weighted avg   0.992347  0.992188  0.992222     86275
+
+
+First correctly detected attack:
+Sample index: 1
+Actual label: Attack
+Prediction: Attack
+Benign probability: 0.000058055
+Attack probability: 0.999941945

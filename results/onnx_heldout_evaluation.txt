@@ -1,0 +1,10 @@
+Samples: 86275
+Accuracy: 0.992188
+Precision: 0.998641
+Recall: 0.991246
+F1: 0.994929
+FPR: 0.008754
+Confusion matrix:
+[[66125   584]
+ [   90 19476]]
+Inference time: 2.735 seconds

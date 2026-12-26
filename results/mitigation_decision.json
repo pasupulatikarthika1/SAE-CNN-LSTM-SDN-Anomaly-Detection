@@ -1,0 +1,17 @@
+{
+    "prediction": "BENIGN",
+    "flows_processed": 1,
+    "decision_source": "ONNX model inference",
+    "flows": [
+        {
+            "flow_index": 1,
+            "src_ip": "10.0.0.1",
+            "dst_ip": "10.0.0.2",
+            "src_port": 40000,
+            "dst_port": 8080,
+            "protocol": 6,
+            "benign_probability": 0.9959235191345215,
+            "prediction": "BENIGN"
+        }
+    ]
+}
