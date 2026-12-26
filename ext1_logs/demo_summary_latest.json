@@ -1,0 +1,24 @@
+{
+  "run_name": "ext1_2pm_1798263458",
+  "log_csv": "ext1_logs/ext1_2pm_1798263458.csv",
+  "replay_count": 1,
+  "daemon_elapsed_ms": 103.34,
+  "base_ai_invocations_est": 1,
+  "ext1_tier2_onnx_invocations": 0,
+  "ai_invocation_reduction_pct_when_onnx_enabled": 100.0,
+  "ext1_summary": {
+    "rows": 1,
+    "tier1_fast": 0,
+    "tier2_onnx": 0,
+    "tier2_bypass": 1,
+    "onnx_escalation_rate": 1.0,
+    "mitigated": 0,
+    "verifying": 1,
+    "cooldown_holds": 0
+  },
+  "baseline_evidence": {
+    "frozen_dir": "baseline_freeze/",
+    "heldout_eval": "results/onnx_heldout_evaluation_corrected.txt",
+    "http_recovery": "results/http_mitigation_recovery_experiment.txt"
+  }
+}
