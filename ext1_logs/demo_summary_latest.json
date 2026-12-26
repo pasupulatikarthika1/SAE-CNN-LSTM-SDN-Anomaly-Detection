@@ -1,8 +1,8 @@
 {
-  "run_name": "ext1_2pm_1798263458",
-  "log_csv": "ext1_logs/ext1_2pm_1798263458.csv",
+  "run_name": "ext1_2pm_1798263537",
+  "log_csv": "ext1_logs/ext1_2pm_1798263537.csv",
   "replay_count": 1,
-  "daemon_elapsed_ms": 103.34,
+  "daemon_elapsed_ms": 112.94,
   "base_ai_invocations_est": 1,
   "ext1_tier2_onnx_invocations": 0,
   "ai_invocation_reduction_pct_when_onnx_enabled": 100.0,
