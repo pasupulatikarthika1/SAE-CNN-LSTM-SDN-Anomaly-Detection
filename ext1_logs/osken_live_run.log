@@ -1,0 +1,131 @@
+/home/karthika/sdn-project/.venv/lib/python3.10/site-packages/os_ken/lib/hub.py:160: EventletDeprecationWarning: 
+Eventlet is deprecated. It is currently being maintained in bugfix mode, and
+we strongly recommend against using it for new projects.
+
+If you are already using Eventlet, we recommend migrating to a different
+framework.  For more detail see
+https://eventlet.readthedocs.io/en/latest/asyncio/migration.html
+
+  import eventlet
+1 RLock(s) were not greened, to fix this error make sure you run eventlet.monkey_patch() before importing any other modules.
+loading app learning_switch.py
+loading app traffic_monitor.py
+loading app os_ken.controller.ofp_handler
+instantiating app learning_switch.py of LearningSwitch
+instantiating app traffic_monitor.py of TrafficMonitor
+Traffic Monitor initialized
+[0;93m2026-12-29 15:31:12.267430090 [W:onnxruntime:Default, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
+EXT1_BRIDGE_READY run=ext1_mininet_live onnx=True
+instantiating app os_ken.controller.ofp_handler of OFPHandler
+Learning switch connected to switch 2
+Monitoring switch 2
+Learning switch connected to switch 1
+Learning switch connected to switch 3
+Monitoring switch 1
+Monitoring switch 3
+Switch 1 disconnected
+Switch 3 disconnected
+Switch 2 disconnected
+Switch None disconnected
+Learning switch connected to switch 1
+Learning switch connected to switch 3
+Learning switch connected to switch 2
+Monitoring switch 1
+Monitoring switch 2
+Monitoring switch 3
+TRAFFIC | switch=1 | flow=(1, 2, None, 'ee:9e:d7:c6:22:cd') | packets=3 | bytes=294 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=1 | flow=(1, 1, None, '52:81:25:6c:da:d9') | packets=2 | bytes=196 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=2 | flow=(2, 3, None, 'ee:9e:d7:c6:22:cd') | packets=3 | bytes=294 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=2 | flow=(2, 2, None, '52:81:25:6c:da:d9') | packets=2 | bytes=196 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=3 | flow=(3, 1, None, 'ee:9e:d7:c6:22:cd') | packets=3 | bytes=294 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=3 | flow=(3, 2, None, '52:81:25:6c:da:d9') | packets=2 | bytes=196 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=1 | flow=(1, 2, None, 'ee:9e:d7:c6:22:cd') | packets=9 | bytes=826 | packet_rate=1.20 pps | byte_rate=106.19 Bps
+TRAFFIC | switch=1 | flow=(1, 1, None, '52:81:25:6c:da:d9') | packets=8 | bytes=728 | packet_rate=1.20 pps | byte_rate=106.19 Bps
+TRAFFIC | switch=3 | flow=(3, 1, None, 'ee:9e:d7:c6:22:cd') | packets=9 | bytes=826 | packet_rate=1.20 pps | byte_rate=106.51 Bps
+TRAFFIC | switch=3 | flow=(3, 2, None, '52:81:25:6c:da:d9') | packets=8 | bytes=728 | packet_rate=1.20 pps | byte_rate=106.51 Bps
+TRAFFIC | switch=2 | flow=(2, 3, None, 'ee:9e:d7:c6:22:cd') | packets=9 | bytes=826 | packet_rate=1.20 pps | byte_rate=106.49 Bps
+TRAFFIC | switch=2 | flow=(2, 2, None, '52:81:25:6c:da:d9') | packets=8 | bytes=728 | packet_rate=1.20 pps | byte_rate=106.49 Bps
+TRAFFIC | switch=1 | flow=(1, 2, None, 'ee:9e:d7:c6:22:cd') | packets=13 | bytes=1218 | packet_rate=0.80 pps | byte_rate=78.18 Bps
+TRAFFIC | switch=1 | flow=(1, 1, None, '52:81:25:6c:da:d9') | packets=12 | bytes=1120 | packet_rate=0.80 pps | byte_rate=78.18 Bps
+TRAFFIC | switch=3 | flow=(3, 1, None, 'ee:9e:d7:c6:22:cd') | packets=13 | bytes=1218 | packet_rate=0.80 pps | byte_rate=78.20 Bps
+TRAFFIC | switch=3 | flow=(3, 2, None, '52:81:25:6c:da:d9') | packets=12 | bytes=1120 | packet_rate=0.80 pps | byte_rate=78.20 Bps
+TRAFFIC | switch=2 | flow=(2, 3, None, 'ee:9e:d7:c6:22:cd') | packets=13 | bytes=1218 | packet_rate=0.80 pps | byte_rate=78.21 Bps
+TRAFFIC | switch=2 | flow=(2, 2, None, '52:81:25:6c:da:d9') | packets=12 | bytes=1120 | packet_rate=0.80 pps | byte_rate=78.21 Bps
+TRAFFIC | switch=1 | flow=(1, 2, None, 'ee:9e:d7:c6:22:cd') | packets=18 | bytes=1708 | packet_rate=1.00 pps | byte_rate=98.29 Bps
+TRAFFIC | switch=1 | flow=(1, 1, None, '52:81:25:6c:da:d9') | packets=17 | bytes=1610 | packet_rate=1.00 pps | byte_rate=98.29 Bps
+TRAFFIC | switch=3 | flow=(3, 1, None, 'ee:9e:d7:c6:22:cd') | packets=18 | bytes=1708 | packet_rate=1.00 pps | byte_rate=98.28 Bps
+TRAFFIC | switch=3 | flow=(3, 2, None, '52:81:25:6c:da:d9') | packets=17 | bytes=1610 | packet_rate=1.00 pps | byte_rate=98.28 Bps
+TRAFFIC | switch=2 | flow=(2, 3, None, 'ee:9e:d7:c6:22:cd') | packets=18 | bytes=1708 | packet_rate=1.00 pps | byte_rate=98.27 Bps
+TRAFFIC | switch=2 | flow=(2, 2, None, '52:81:25:6c:da:d9') | packets=17 | bytes=1610 | packet_rate=1.00 pps | byte_rate=98.27 Bps
+TRAFFIC | switch=1 | flow=(1, 2, None, 'ee:9e:d7:c6:22:cd') | packets=21 | bytes=2002 | packet_rate=0.59 pps | byte_rate=57.52 Bps
+TRAFFIC | switch=1 | flow=(1, 1, None, '52:81:25:6c:da:d9') | packets=20 | bytes=1904 | packet_rate=0.59 pps | byte_rate=57.52 Bps
+TRAFFIC | switch=3 | flow=(3, 1, None, 'ee:9e:d7:c6:22:cd') | packets=21 | bytes=2002 | packet_rate=0.57 pps | byte_rate=56.01 Bps
+TRAFFIC | switch=3 | flow=(3, 2, None, '52:81:25:6c:da:d9') | packets=20 | bytes=1904 | packet_rate=0.57 pps | byte_rate=56.01 Bps
+TRAFFIC | switch=2 | flow=(2, 3, None, 'ee:9e:d7:c6:22:cd') | packets=21 | bytes=2002 | packet_rate=0.57 pps | byte_rate=56.02 Bps
+TRAFFIC | switch=2 | flow=(2, 2, None, '52:81:25:6c:da:d9') | packets=20 | bytes=1904 | packet_rate=0.57 pps | byte_rate=56.02 Bps
+TRAFFIC | switch=1 | flow=(1, 2, None, 'ee:9e:d7:c6:22:cd') | packets=21 | bytes=2002 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=1 | flow=(1, 1, None, '52:81:25:6c:da:d9') | packets=20 | bytes=1904 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=2 | flow=(2, 3, None, 'ee:9e:d7:c6:22:cd') | packets=21 | bytes=2002 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=2 | flow=(2, 2, None, '52:81:25:6c:da:d9') | packets=20 | bytes=1904 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=3 | flow=(3, 1, None, 'ee:9e:d7:c6:22:cd') | packets=21 | bytes=2002 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=3 | flow=(3, 2, None, '52:81:25:6c:da:d9') | packets=20 | bytes=1904 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=2 | flow=(2, 3, None, 'ee:9e:d7:c6:22:cd') | packets=21 | bytes=2002 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=2 | flow=(2, 2, None, '52:81:25:6c:da:d9') | packets=20 | bytes=1904 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=1 | flow=(1, 2, None, 'ee:9e:d7:c6:22:cd') | packets=21 | bytes=2002 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=1 | flow=(1, 1, None, '52:81:25:6c:da:d9') | packets=20 | bytes=1904 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=3 | flow=(3, 1, None, 'ee:9e:d7:c6:22:cd') | packets=21 | bytes=2002 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=3 | flow=(3, 2, None, '52:81:25:6c:da:d9') | packets=20 | bytes=1904 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=1 | flow=(1, 2, None, 'ee:9e:d7:c6:22:cd') | packets=21 | bytes=2002 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=1 | flow=(1, 1, None, '52:81:25:6c:da:d9') | packets=20 | bytes=1904 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=2 | flow=(2, 3, None, 'ee:9e:d7:c6:22:cd') | packets=21 | bytes=2002 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=2 | flow=(2, 2, None, '52:81:25:6c:da:d9') | packets=20 | bytes=1904 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=3 | flow=(3, 1, None, 'ee:9e:d7:c6:22:cd') | packets=21 | bytes=2002 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=3 | flow=(3, 2, None, '52:81:25:6c:da:d9') | packets=20 | bytes=1904 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=1 | flow=(1, 2, None, 'ee:9e:d7:c6:22:cd') | packets=21 | bytes=2002 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=1 | flow=(1, 1, None, '52:81:25:6c:da:d9') | packets=20 | bytes=1904 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=2 | flow=(2, 3, None, 'ee:9e:d7:c6:22:cd') | packets=21 | bytes=2002 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=2 | flow=(2, 2, None, '52:81:25:6c:da:d9') | packets=20 | bytes=1904 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=3 | flow=(3, 1, None, 'ee:9e:d7:c6:22:cd') | packets=21 | bytes=2002 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=3 | flow=(3, 2, None, '52:81:25:6c:da:d9') | packets=20 | bytes=1904 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=2 | flow=(2, 3, None, 'ee:9e:d7:c6:22:cd') | packets=21 | bytes=2002 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=2 | flow=(2, 2, None, '52:81:25:6c:da:d9') | packets=20 | bytes=1904 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=1 | flow=(1, 2, None, 'ee:9e:d7:c6:22:cd') | packets=21 | bytes=2002 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=1 | flow=(1, 1, None, '52:81:25:6c:da:d9') | packets=20 | bytes=1904 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=3 | flow=(3, 1, None, 'ee:9e:d7:c6:22:cd') | packets=21 | bytes=2002 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=3 | flow=(3, 2, None, '52:81:25:6c:da:d9') | packets=20 | bytes=1904 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=1 | flow=(1, 2, None, 'ee:9e:d7:c6:22:cd') | packets=21 | bytes=2002 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=1 | flow=(1, 1, None, '52:81:25:6c:da:d9') | packets=20 | bytes=1904 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=2 | flow=(2, 3, None, 'ee:9e:d7:c6:22:cd') | packets=21 | bytes=2002 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=2 | flow=(2, 2, None, '52:81:25:6c:da:d9') | packets=20 | bytes=1904 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=3 | flow=(3, 1, None, 'ee:9e:d7:c6:22:cd') | packets=21 | bytes=2002 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=3 | flow=(3, 2, None, '52:81:25:6c:da:d9') | packets=20 | bytes=1904 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=1 | flow=(1, 2, None, 'ee:9e:d7:c6:22:cd') | packets=21 | bytes=2002 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=1 | flow=(1, 1, None, '52:81:25:6c:da:d9') | packets=20 | bytes=1904 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=3 | flow=(3, 1, None, 'ee:9e:d7:c6:22:cd') | packets=21 | bytes=2002 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=3 | flow=(3, 2, None, '52:81:25:6c:da:d9') | packets=20 | bytes=1904 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=2 | flow=(2, 3, None, 'ee:9e:d7:c6:22:cd') | packets=21 | bytes=2002 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=2 | flow=(2, 2, None, '52:81:25:6c:da:d9') | packets=20 | bytes=1904 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=1 | flow=(1, 2, None, 'ee:9e:d7:c6:22:cd') | packets=21 | bytes=2002 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=1 | flow=(1, 1, None, '52:81:25:6c:da:d9') | packets=20 | bytes=1904 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=2 | flow=(2, 3, None, 'ee:9e:d7:c6:22:cd') | packets=21 | bytes=2002 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=2 | flow=(2, 2, None, '52:81:25:6c:da:d9') | packets=20 | bytes=1904 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=3 | flow=(3, 1, None, 'ee:9e:d7:c6:22:cd') | packets=21 | bytes=2002 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=3 | flow=(3, 2, None, '52:81:25:6c:da:d9') | packets=20 | bytes=1904 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=1 | flow=(1, 2, None, 'ee:9e:d7:c6:22:cd') | packets=21 | bytes=2002 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=1 | flow=(1, 1, None, '52:81:25:6c:da:d9') | packets=20 | bytes=1904 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=2 | flow=(2, 3, None, 'ee:9e:d7:c6:22:cd') | packets=21 | bytes=2002 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=2 | flow=(2, 2, None, '52:81:25:6c:da:d9') | packets=20 | bytes=1904 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=3 | flow=(3, 1, None, 'ee:9e:d7:c6:22:cd') | packets=21 | bytes=2002 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=3 | flow=(3, 2, None, '52:81:25:6c:da:d9') | packets=20 | bytes=1904 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=2 | flow=(2, 3, None, 'ee:9e:d7:c6:22:cd') | packets=21 | bytes=2002 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=2 | flow=(2, 2, None, '52:81:25:6c:da:d9') | packets=20 | bytes=1904 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=1 | flow=(1, 2, None, 'ee:9e:d7:c6:22:cd') | packets=21 | bytes=2002 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=1 | flow=(1, 1, None, '52:81:25:6c:da:d9') | packets=20 | bytes=1904 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=3 | flow=(3, 1, None, 'ee:9e:d7:c6:22:cd') | packets=21 | bytes=2002 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=3 | flow=(3, 2, None, '52:81:25:6c:da:d9') | packets=20 | bytes=1904 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=1 | flow=(1, 2, None, 'ee:9e:d7:c6:22:cd') | packets=21 | bytes=2002 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=1 | flow=(1, 1, None, '52:81:25:6c:da:d9') | packets=20 | bytes=1904 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=2 | flow=(2, 3, None, 'ee:9e:d7:c6:22:cd') | packets=21 | bytes=2002 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=2 | flow=(2, 2, None, '52:81:25:6c:da:d9') | packets=20 | bytes=1904 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=3 | flow=(3, 1, None, 'ee:9e:d7:c6:22:cd') | packets=21 | bytes=2002 | packet_rate=0.00 pps | byte_rate=0.00 Bps
+TRAFFIC | switch=3 | flow=(3, 2, None, '52:81:25:6c:da:d9') | packets=20 | bytes=1904 | packet_rate=0.00 pps | byte_rate=0.00 Bps
