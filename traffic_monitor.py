@@ -30,8 +30,10 @@ class TrafficMonitor(app_manager.OSKenApp):
         try:
             from ext1_monitor_bridge import MonitorBridge
             self.ext1_bridge = MonitorBridge(run_name="ext1_mininet_live", enable_onnx=True)
-        except Exception:
+            self.logger.info("EXT1_BRIDGE_READY run=ext1_mininet_live onnx=True")
+        except Exception as e:
             self.ext1_bridge = None
+            self.logger.warning("EXT1_BRIDGE_INIT_ERR: %s", e)
 
     @set_ev_cls(
         ofp_event.EventOFPStateChange,
