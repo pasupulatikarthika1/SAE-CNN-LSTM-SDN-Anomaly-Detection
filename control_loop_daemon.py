@@ -50,10 +50,14 @@ class OnnxScorer:
                 arr = padded
             vec = self.scaler.transform(arr).astype(np.float32)
 
-        x = vec
+        x = np.nan_to_num(vec, nan=0.0, posinf=0.0, neginf=0.0).astype(np.float32)
         if len(self.input_shape) == 3:
-            seq = self.input_shape[1] if isinstance(self.input_shape[1], int) and self.input_shape[1] > 0 else 1
-            x = np.repeat(vec[:, None, :], seq, axis=1)
+            seq = self.input_shape[1] if isinstance(self.input_shape[1], int) and self.input_shape[1] > 0 else 32
+            ch = self.input_shape[2] if isinstance(self.input_shape[2], int) and self.input_shape[2] > 0 else 1
+            flat = x.reshape(-1)[: seq * ch]
+            if flat.size < seq * ch:
+                flat = np.pad(flat, (0, seq * ch - flat.size))
+            x = flat.reshape(1, seq, ch).astype(np.float32)
 
         out = self.session.run(None, {self.input_name: x})[0]
         score = float(np.clip(np.asarray(out).reshape(-1)[0], 0.0, 1.0))

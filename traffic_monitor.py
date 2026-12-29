@@ -27,6 +27,12 @@ class TrafficMonitor(app_manager.OSKenApp):
 
         self.logger.info("Traffic Monitor initialized")
 
+        try:
+            from ext1_monitor_bridge import MonitorBridge
+            self.ext1_bridge = MonitorBridge(run_name="ext1_mininet_live", enable_onnx=True)
+        except Exception:
+            self.ext1_bridge = None
+
     @set_ev_cls(
         ofp_event.EventOFPStateChange,
         [MAIN_DISPATCHER, DEAD_DISPATCHER]
@@ -169,4 +175,13 @@ class TrafficMonitor(app_manager.OSKenApp):
                 packet_rate,
                 byte_rate
             )
-
+            if getattr(self, "ext1_bridge", None) is not None:
+                try:
+                    self.ext1_bridge.push_flow_window(
+                        flow_key=f"s{dpid}:{key}",
+                        pps=float(packet_rate),
+                        protocols=["TCP"],
+                        syn_ack_ratio=1.0,
+                    )
+                except Exception as e:
+                    self.logger.warning("EXT1_HOOK_ERR: %s", e)
